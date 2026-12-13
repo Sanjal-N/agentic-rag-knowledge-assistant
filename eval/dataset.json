@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What chunk size and overlap does the Helios platform use when indexing documents?",
+    "ground_truth": "The Helios platform uses a default chunk size of 1,000 characters with a 200-character overlap to preserve cross-sentence context.",
+    "expected_page": 1
+  },
+  {
+    "question": "How are vector embeddings stored and indexed in PostgreSQL?",
+    "ground_truth": "Vector embeddings are 768 dimensions stored in PostgreSQL 16 with pgvector and indexed with an HNSW index using vector_cosine_ops.",
+    "expected_page": 1
+  },
+  {
+    "question": "How does Hybrid Retrieval combine vector search and full-text search?",
+    "ground_truth": "It executes pgvector cosine similarity search and PostgreSQL GIN full-text search ranked with ts_rank_cd, then fuses both lists using Reciprocal Rank Fusion (RRF) with k = 60.",
+    "expected_page": 2
+  },
+  {
+    "question": "What happens if the Groundedness Verification node detects unsupported claims?",
+    "ground_truth": "If unsupported claims are detected, the LangGraph state machine triggers one strict regeneration retry to eliminate hallucinations.",
+    "expected_page": 3
+  },
+  {
+    "question": "What RAGAS evaluation thresholds are required for production release gates?",
+    "ground_truth": "Production release gates require RAGAS scores to exceed 0.90 Faithfulness, 0.85 Answer Relevancy, and 0.85 Context Recall.",
+    "expected_page": 4
+  }
+]

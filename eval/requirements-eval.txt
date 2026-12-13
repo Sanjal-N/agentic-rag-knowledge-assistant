@@ -1,0 +1,5 @@
+ragas>=0.4.0
+datasets>=3.0.0
+langchain-openai>=0.2.0
+langchain-google-genai>=2.0.0
+fpdf2>=2.8.0
